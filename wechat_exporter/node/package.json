@@ -1,0 +1,8 @@
+{
+  "name": "wechat-exporter-node",
+  "private": true,
+  "type": "commonjs",
+  "dependencies": {
+    "silk-wasm": "3.7.1"
+  }
+}
